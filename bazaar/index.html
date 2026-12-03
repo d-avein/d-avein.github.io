@@ -165,9 +165,9 @@ td:first-child{font:700 26px "Barlow Condensed",sans-serif}
 var $=function(id){return document.getElementById(id)};
 var SLIDES=['p17','p06','p16','p21','p22','p25','p08','p29','p27','p23','p15','p26'];
 var P=[
-  {no:12,en:'BOOTCUT LEGGINGS',ko:'솔리드 핏 부츠컷 레깅스',price:69000,img:'p06',desc:'무릎 아래로 자연스럽게 퍼지는 부츠컷 실루엣.',
+  {no:12,en:'BOOTCUT LEGGINGS',ko:'솔리드 핏 부츠컷 레깅스',price:69000,img:'p07',pos:'center 82%',desc:'무릎 아래로 자연스럽게 퍼지는 부츠컷 실루엣.',
    size:[['S',26,24,27,97],['M',27,25,27,99],['L',29,25,27.5,101]]},
-  {no:13,en:'ANKLE LEGGINGS',ko:'솔리드 핏 8부 레깅스',price:59000,img:'p21',desc:'발목 위에서 깔끔하게 떨어지는 8부 기장.',
+  {no:13,en:'ANKLE LEGGINGS',ko:'솔리드 핏 8부 레깅스',price:59000,img:'p27',desc:'발목 위에서 깔끔하게 떨어지는 8부 기장.',
    size:[['S',28,21,9.5,79.5],['M',29,23,10,82],['L',31,24,10.5,83.5]]},
   {no:14,en:'BIKER SHORTS',ko:'솔리드 핏 바이커 쇼츠',price:49000,img:'p16',desc:'허벅지 중간에서 떨어지는 바이커 쇼츠 기장.',
    size:[['S',25,20,18,34],['M',26,20,18,35],['L',27,20,20,38]]}
@@ -184,7 +184,7 @@ function play(){clearInterval(timer);timer=setInterval(next,5500)}
 play();
 
 /* 상품·가격 */
-$('prods').innerHTML=P.map(function(p){return '<div class="prod"><div class="ph"><img src="'+p.img+'.jpg" alt="'+p.ko+'"></div><div class="bd"><div class="nm">'+p.en+'</div><div class="ko">'+p.ko+'</div><div class="reg">정가 '+won(p.price)+'</div><div class="now en">'+won(cut(p.price,20))+'<small>바자회 20%</small></div><div class="max">팔로우 + 업로드 하면 <b>'+won(cut(p.price,30))+'</b></div><div class="desc">'+p.desc+' · S / M / L</div></div></div>'}).join('');
+$('prods').innerHTML=P.map(function(p){return '<div class="prod"><div class="ph"'+''+'><img src="'+p.img+'.jpg" alt="'+p.ko+'"'+(p.pos?' style="object-position:'+p.pos+'"':'')+'></div><div class="bd"><div class="nm">'+p.en+'</div><div class="ko">'+p.ko+'</div><div class="reg">정가 '+won(p.price)+'</div><div class="now en">'+won(cut(p.price,20))+'<small>바자회 20%</small></div><div class="max">팔로우 + 업로드 하면 <b>'+won(cut(p.price,30))+'</b></div><div class="desc">'+p.desc+' · S / M / L</div></div></div>'}).join('');
 
 /* 사이즈 */
 var sel=0;
