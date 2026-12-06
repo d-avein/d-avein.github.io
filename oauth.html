@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>D'AVEIN 재고관리 연결</title></head>
-<body style="font:16px sans-serif;padding:40px">카페24 연결 중…
-<script>if(/[?&]code=/.test(location.search))location.replace("https://script.google.com/macros/s/AKfycbxVnwwXEZs1FPFVtr0-BrDeBC8hlAunFOUEPoZxUy6qE7j_hJj-0Fw75_w1txam1eQi5w/exec"+location.search);</script>
+<body style="font:16px sans-serif;padding:40px;line-height:1.6"><div id="m">카페24 연결 중…</div>
+<script>var q=new URLSearchParams(location.search);if(q.get('code'))location.replace("https://script.google.com/macros/s/AKfycbxVnwwXEZs1FPFVtr0-BrDeBC8hlAunFOUEPoZxUy6qE7j_hJj-0Fw75_w1txam1eQi5w/exec"+location.search);
+else if(q.get('error')){var e=q.get('error'),t=e==='invalid_scope'?'카페24 개발자센터의 앱 권한에 이번에 필요한 권한(주문 쓰기·배송 읽기)이 아직 없어요. 개발자센터에서 권한을 추가한 뒤 다시 연결해 주세요.':e==='access_denied'?'동의를 취소하셨어요. 다시 연결하려면 재고관리 화면에서 버튼을 다시 눌러주세요.':'카페24 연결에 실패했어요.';document.getElementById('m').textContent=t+' (오류: '+e+')';}</script>
 </body></html>
