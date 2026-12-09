@@ -108,6 +108,9 @@ main section.in-l{animation:inl .28s ease-out}main section.in-r{animation:inr .2
 .qrc h3{margin:0;font:700 26px "Barlow Condensed",sans-serif;letter-spacing:.03em}.qrc p{margin:2px 0 0;color:var(--mut);font-size:15px}
 .idle{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);background:rgba(20,20,20,.85);color:#fff;font-size:13px;padding:6px 14px;border-radius:99px;pointer-events:none;opacity:0;transition:opacity .4s}
 .idle.show{opacity:1}
+
+.drawbar{position:absolute;left:0;right:0;bottom:100%;background:#6b1f2e;color:#fff;display:flex;align-items:center;justify-content:center;gap:14px;padding:12px 20px;font-weight:700;font-size:clamp(18px,2.4vw,23px);white-space:nowrap}
+.drawbar em{font-style:normal;background:#fff;color:#6b1f2e;border-radius:99px;padding:3px 12px;font-size:.85em}
 </style>
 </head>
 <body>
@@ -121,7 +124,8 @@ main section.in-l{animation:inl .28s ease-out}main section.in-r{animation:inr .2
     <div>
       <div class="big en">KABUTO BAZAAR · <b>UP TO 30% OFF</b></div>
       <div class="sub">디아베인 레깅스 기본 20% + 팔로우 5% + 업로드 5% · 판매 금액의 30%는 기부됩니다</div>
-      <div class="sub draw">🎁 뽑기 이벤트 · 구매하지 않아도 누구나 참여<span class="d1"><i> · </i>1등 디아베인 레깅스</span></div>
+      <div class="drawbar">🎁 뽑기 이벤트 <em>누구나 참여</em> 1등 디아베인 레깅스</div>
+
     </div>
     <div class="tap">화면을 터치해 보세요 👆</div>
   </div>
